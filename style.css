@@ -1,0 +1,153 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,#0a0f2c,#1f2f6f);
+    color:white;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    text-align:center;
+    padding:30px;
+    background:#111;
+}
+
+header h1{
+    font-size:4rem;
+
+    background: linear-gradient(
+        90deg,
+        #f7d02c,
+        #ffffff,
+        #4d6fff
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+nav a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+.historia{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    padding:30px;
+}
+
+.trio-criacao{
+    display:flex;
+    justify-content:center;
+    position: relative;
+    right: 100px;
+    gap:30px;
+    flex-wrap:wrap;
+    padding:40px;
+}
+
+.pokemon-card{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    width:280px;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.pokemon-card:hover{
+    transform:translateY(-10px);
+}
+
+.pokemon-card img{
+    position: relative;
+    right: 0px;
+    width:220px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.trio{
+    position: relative;
+    bottom: 80px;
+    left: 640px;
+}
+
+.origem{
+    position: relative;
+    top: 50px;
+    left: 600px;
+}
+
+.background{
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.pokebola{
+    position: absolute;
+    width: 80px;
+    opacity: 0.15;
+}
+
+.p1{
+    top: 15%;
+    animation: voar 20s linear infinite;
+}
+
+.p2{
+    top: 50%;
+    animation: voar 25s linear infinite;
+}
+
+.p3{
+    top: 75%;
+    animation: voar 18s linear infinite;
+}
+
+.p4{
+    top: 15%;
+    animation: voar 20s linear infinite;
+}
+
+.p5{
+    top: 50%;
+    animation: voar 25s linear infinite;
+}
+
+.p6{
+    top: 75%;
+    animation: voar 18s linear infinite;
+}
+
+@keyframes voar{
+    from{
+        left: -100px;
+        transform: rotate(0deg);
+    }
+
+    to{
+        left: 110%;
+        transform: rotate(720deg);
+    }
+}
